@@ -16,6 +16,98 @@ export type Project = {
 
 const projects: Project[] = [
   {
+    id: 'nanami',
+    title: 'Nanami',
+    category: 'Microkernel-based OS',
+    shortDescription: 'User-level operating system built on the A9N Microkernel',
+    longDescription: `
+Nanami is an experimental operating system written primarily in Rust and built on the A9N Microkernel.
+Device drivers, filesystems, networking, and the Honoka desktop run in user space.
+
+It also provides Linux and FreeBSD compatibility through its Alter subsystems, including support for running a Debian Xfce desktop.
+
+<figure>
+  <img src="/images/projects/nanami-screenshot.png" alt="Nanami running Debian Xfce through Alter/Linux" />
+  <figcaption>Debian trixie running on Alter/Linux, a user-level Linux compatibility layer.</figcaption>
+</figure>
+    `,
+    image: '/images/projects/nanami.png',
+    technologies: ['Rust', 'A9N Microkernel'],
+    githubLink: 'https://github.com/horizon2038/Nanami',
+    demoLink: 'https://a9n-project.org/projects/nanami',
+    features: [
+      'User-space Drivers and OS Services',
+      'Honoka Desktop',
+      'Linux and FreeBSD Compatibility',
+    ],
+  },
+  {
+    id: 'a9n-types-abi',
+    title: 'a9n-types / a9n-abi',
+    category: 'Rust Libraries',
+    shortDescription: 'Shared types and ABI definitions for the A9N Microkernel',
+    longDescription: `
+Two Rust crates define the shared data types and kernel interface used throughout the A9N Microkernel ecosystem.
+
+[a9n-types](https://github.com/horizon2038/a9n-types) provides architecture-independent definitions for capabilities, messages, errors, and data structures shared by the kernel and user-level components.
+
+[a9n-abi](https://github.com/horizon2038/a9n-abi) defines kernel call numbers, capability operations, message register layouts, and low-level calling conventions.
+
+Both crates support \`no_std\` environments.
+
+See the project pages for [a9n-types](https://a9n-project.org/projects/a9n-types) and [a9n-abi](https://a9n-project.org/projects/a9n-abi).
+    `,
+    technologies: ['Rust', 'no_std'],
+    githubLink: 'https://github.com/horizon2038/a9n-abi',
+    demoLink: 'https://a9n-project.org/projects/a9n-abi',
+    features: [
+      'Architecture-independent Shared Types',
+      'Kernel and Capability Call Definitions',
+      'no_std Support',
+    ],
+  },
+  {
+    id: 'glsl-viewer',
+    title: 'GLSL Viewer',
+    category: 'Shader Viewer',
+    shortDescription: 'Cross-platform GLSL fragment shader viewer with live reloading',
+    longDescription: `
+GLSL Viewer is a cross-platform fragment shader viewer written in Rust using OpenGL.
+It watches shader files and recompiles them whenever they are saved, keeping the last successfully compiled shader running if a compilation fails.
+
+It supports standard GLSL fragment shaders and Shadertoy-style \`mainImage\` functions, with time, resolution, frame, and mouse uniforms for interactive visuals.
+    `,
+    technologies: ['Rust', 'GLSL', 'OpenGL', 'glium'],
+    githubLink: 'https://github.com/horizon2038/glsl-viewer',
+    features: [
+      'Automatic Shader Reloading',
+      'Shadertoy-style Shader Support',
+      'Time and Mouse Uniforms',
+      'Configurable Window Size and Frame Rate',
+    ],
+  },
+  {
+    id: 'vjay',
+    title: 'VJAY',
+    category: 'VJ Application',
+    shortDescription: 'Node-based VJ application for live visual performances',
+    longDescription: `
+VJAY is a node-based VJ application built with Rust, GPUI, and WebGPU through wgpu.
+It lets users create visual patches with live node previews, build custom performance controls, and route multiple video outputs.
+
+The project is developed in the [keio-imas organization](https://github.com/keio-imas/vjay).
+    `,
+    image: '/images/projects/vjay.png',
+    technologies: ['Rust', 'GPUI', 'WebGPU', 'wgpu'],
+    githubLink: 'https://github.com/keio-imas/vjay',
+    features: [
+      'Node-based Visual Patches',
+      'Live Node Previews',
+      'Custom Performance Controls',
+      'Multiple Video Outputs',
+    ],
+  },
+  {
     id: 'spencer',
     title: 'SPENCER',
     category: 'OS Development Kit',
@@ -30,6 +122,7 @@ It allows for the easy creation of software that can run on bare metal.
     image: '/images/projects/spencer.png',
     technologies: ['Rust'],
     githubLink: 'https://github.com/horizon2038/spencer',
+    demoLink: 'https://a9n-project.org/projects/spencer',
     features: [
       'OS Development Kit',
       'Build System',
@@ -116,6 +209,7 @@ It properly loads the Kernel Executable and Init Executable, making the system o
     image: '/images/projects/a9nloader-rs.png',
     technologies: ['Rust', 'uefi-rs'],
     githubLink: 'https://github.com/horizon2038/A9NLoader-rs',
+    demoLink: 'https://a9n-project.org/projects/a9nloader-rs',
     features: [
     ],
   },
@@ -136,6 +230,7 @@ This project was supported by the 2024 Mitou IT Program. The video of the final 
     image: '/images/projects/nun.png',
     technologies: ['Rust'],
     githubLink: 'https://github.com/horizon2038/Nun',
+    demoLink: 'https://a9n-project.org/projects/nun',
     features: [
     ],
   },
