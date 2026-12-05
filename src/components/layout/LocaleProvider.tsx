@@ -2,7 +2,8 @@
 
 import {createContext, useContext, useEffect, useState} from 'react';
 import {usePathname} from 'next/navigation';
-import type {Locale} from '@/lib/projects';
+
+type Locale = 'ja' | 'en';
 
 const LocaleContext = createContext<{
     locale: Locale;

@@ -28,7 +28,7 @@ export function HomeContent() {
             <div className="featured-projects">{featured.map(project => <article key={project.id}>
                 <Link href={`/projects#${project.id}`} className="featured-image" aria-label={`${project.title} ${locale === 'ja' ? 'の紹介' : 'overview'}`}><Image src={project.image!} alt={project.title} width={640} height={360} sizes="(max-width: 640px) 100vw, 33vw" /></Link>
                 <h3><Link href={`/projects#${project.id}`}>{project.title}</Link></h3>
-                <p>{project[locale].shortDescription}</p>
+                <p>{project.shortDescription}</p>
             </article>)}</div>
         </section>
         <section className="home-blog" aria-labelledby="home-blog-heading">
