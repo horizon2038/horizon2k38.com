@@ -20,6 +20,12 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Auto Mosaic
+
+`/tools/auto-mosaic` embeds the Auto Mosaic Wasm editor. Its complete static distribution, including the face detector and licenses, is checked into `public/auto-mosaic/`, so deployment only needs the usual Next.js build.
+
+To update it, run `./build-web.sh` in the sibling `../auto-mosaic` repository, then run `npm run sync:auto-mosaic` here. A different distribution directory can be supplied with `npm run sync:auto-mosaic -- /path/to/dist/auto-mosaic`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

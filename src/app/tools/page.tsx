@@ -8,6 +8,11 @@ export const metadata: Metadata = {
 
 const tools = [
     {
+        href: "/tools/auto-mosaic",
+        title: "Auto Mosaic",
+        description: "Automatically pixelate faces and edit mosaic regions in your browser",
+    },
+    {
         href: "/tools/cpu-clock-calculator",
         title: "CPU Clock Calculator",
         description: "Calculate execution time from CPU clock frequency and clock cycles",
